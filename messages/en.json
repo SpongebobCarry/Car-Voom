@@ -1,0 +1,205 @@
+
+{
+  "RootLayout": {
+    "title": "Car Voom",
+    "description": "Your trusted partner for quality used cars and expert services."
+  },
+  "Header": {
+    "home": "Home",
+    "inventory": "Inventory",
+    "about": "About",
+    "contact": "Contact",
+    "languages": {
+      "select": "Language",
+      "en": "English",
+      "fr": "Français",
+      "es": "Español"
+    }
+  },
+  "Footer": {
+    "copyright": "© {year} Car Voom. All rights reserved.",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "privacy": "Privacy Policy",
+    "copyrightPolicy": "Copyright Policy"
+  },
+  "HomePage": {
+    "title": "Welcome to Car Voom",
+    "subtitle": "Your trusted partner for quality used cars and expert automotive services. We are dedicated to providing you with an exceptional experience.",
+    "viewCars": "View Our Cars"
+  },
+  "Inventory": {
+    "title": "Our Car Inventory",
+    "subtitle": "Browse our curated selection of high-quality, pre-owned vehicles.",
+    "soldCarsTitle": "Sold Cars",
+    "viewDetails": "View Details",
+    "year": "Year: {year}",
+    "miles": "{count} KM",
+    "status": {
+      "available": "Available",
+      "sold": "Sold"
+    }
+  },
+  "CarDetailsPage": {
+    "back": "Back to Inventory",
+    "mileage": "Mileage",
+    "year": "Year",
+    "miles": "KM",
+    "contact": "Contact Us About This Car"
+  },
+  "CarDescriptions": {
+    "car_1": "A reliable and fuel-efficient SUV, this Honda CRV is perfect for daily commuting and family trips. It has been well-maintained and is ready for its next adventure.",
+    "car_2": "This tough and powerful Dodge Ram is built to handle any job. With a durable engine and a comfortable interior, it's a great choice for both work and daily driving.",
+    "car_3": "Experience the perfect blend of comfort and reliability with this Certified Pre-Owned Toyota Camry. Low mileage and in pristine condition, it's an excellent choice for a family sedan.",
+    "car_4": "A sporty and stylish hatchback, this Hyundai Veloster offers a fun driving experience with great fuel economy. It has been well-maintained and is perfect for city driving.",
+    "car_5": "Drive in style with this Certified Pre-Owned BMW 3 Series. A perfect combination of luxury and performance, this vehicle has low mileage and has been meticulously cared for.",
+    "car_6": "A classic and budget-friendly sedan, this Alero is a practical choice for getting around town. It's an older model but has been reliably maintained.",
+    "car_7": "This compact Jeep Compass is a great all-around SUV, offering a smooth ride and capable handling for both city streets and weekend getaways."
+  },
+  "ContactComponent": {
+    "title": "Get in Touch",
+    "subtitle": "We're here to help with all your automotive needs. Reach out to us today!",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address"
+  },
+  "ContactForm": {
+    "title": "Send us a Message",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "inquiry": "Your Inquiry",
+    "submit": "Send Message",
+    "successTitle": "Message Sent!",
+    "successDescription": "Thank you for contacting us. We'll get back to you shortly.",
+    "errorTitle": "Submission Failed!",
+    "errorDescription": "There was an error sending your message. Please try again later.",
+    "placeholders": {
+      "fullName": "John Doe",
+      "email": "john.doe@example.com",
+      "inquiry": "I'm interested in the Toyota Camry..."
+    },
+    "validation": {
+      "fullNameTooShort": "Full name must be at least 2 characters.",
+      "invalidEmail": "Invalid email address.",
+      "inquiryTooShort": "Inquiry must be at least 10 characters.",
+      "inquiryTooLong": "Inquiry must not be longer than 500 characters."
+    }
+  },
+  "AboutPage": {
+    "title": "About Us",
+    "intro": "Welcome to Car Voom, your trusted source for quality used cars in Montreal, Quebec.",
+    "whoTitle": "Who We Are",
+    "whoBody": "Car Voom is a proudly local dealership focused on helping people find reliable, affordable vehicles without the hassle. We believe that buying a car should be a simple, honest, and satisfying experience — and we’re here to make that happen.",
+    "offerTitle": "What We Offer",
+    "offerSubTitle": "Used Car Sales",
+    "offerBody": "Our inventory features a range of well-maintained used vehicles, each carefully inspected before sale. Whether you need a fuel-efficient commuter or a spacious family vehicle, we’ve got options to match your needs and budget.",
+    "whyTitle": "Why Choose Car Voom",
+    "whyPoints": [
+      "Locally owned and operated in Montreal",
+      "Friendly, pressure-free buying experience",
+      "Fair pricing with full transparency",
+      "A reputation built on trust and service"
+    ],
+    "missionTitle": "Our Mission",
+    "missionBody": "To make car buying easy, affordable, and worry-free — with a focus on quality vehicles and excellent customer care.",
+    "contactTitle": "Get in Touch",
+    "contactBody": "Interested in a car or have questions? We’d love to hear from you.",
+    "phone": "Phone:",
+    "email": "Email:",
+    "location": "Location:"
+  },
+  "PrivacyPage": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated:",
+    "intro": "Car Voom (\"we\", \"our\", or \"us\") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard the information you provide to us, in accordance with Quebec’s Law 25 and PIPEDA.",
+    "infoTitle": "1. Information We Collect",
+    "infoBody": "When you use the contact form on our website, we may collect the following personal information:",
+    "infoPoints": [
+      "Your name",
+      "Email address",
+      "Phone number",
+      "Message content or inquiry details"
+    ],
+    "purposeTitle": "2. Purpose of Collection",
+    "purposeBody": "We collect your personal information solely to:",
+    "purposePoints": [
+      "Respond to your inquiries",
+      "Provide information about our vehicles or services",
+      "Communicate with you regarding your request"
+    ],
+    "consentTitle": "3. Consent",
+    "consentBody": "By submitting the contact form, you give your consent for us to collect and use your information for the purposes listed above. You can withdraw your consent at any time by contacting us directly.",
+    "storageTitle": "4. Storage and Security",
+    "storageBody": "Your information is stored securely and only accessible by authorized personnel. We use appropriate safeguards to prevent unauthorized access or disclosure.",
+    "sharingTitle": "5. Information Sharing",
+    "sharingBody": "We do not sell, rent, or share your personal information with third parties, except:",
+    "sharingPoints": [
+      "When legally required",
+      "With your explicit consent"
+    ],
+    "rightsTitle": "6. Your Rights",
+    "rightsBody": "Under Law 25 and PIPEDA, you have the right to:",
+    "rightsPoints": [
+      "Access your personal information",
+      "Request corrections",
+      "Withdraw your consent",
+      "Request deletion (if legally applicable)"
+    ],
+    "rightsContact": "To exercise any of these rights, contact us at:",
+    "contactInfo": "📧 <br />📞 +1 (514) 820-6787<",
+    "cookiesTitle": "7. Cookies",
+    "cookiesBody": "Our website does not use cookies or tracking technologies. No personal or non-personal data is collected automatically during your visit.",
+    "updatesTitle": "8. Updates to This Policy",
+    "updatesBody": "This Privacy Policy may be updated to reflect changes in our practices or legal obligations. The latest version will always be available on our website."
+  },
+  "CopyrightPage": {
+    "title": "Copyright Policy",
+    "lastUpdated": "Last updated:",
+    "intro": "All content on this website is the property of Car Voom unless otherwise stated. This includes but is not limited to:",
+    "introPoints": [
+      "Text",
+      "Images",
+      "Vehicle listings",
+      "Logos and branding",
+      "Page layouts and design elements"
+    ],
+    "ownershipTitle": "1. Copyright Ownership",
+    "ownershipBody": "All original material is protected under the Copyright Act of Canada and international copyright laws. Unauthorized use, reproduction, or distribution of any content from this website is strictly prohibited.",
+    "permittedUseTitle": "2. Permitted Use",
+    "permittedUseYouMay": "You may:",
+    "permittedUseYouMayPoints": [
+      "View and share links to our public pages for personal, non-commercial use",
+      "Contact us if you would like to reference or use our material for any purpose"
+    ],
+    "permittedUseYouMayNot": "You may not:",
+    "permittedUseYouMayNotPoints": [
+      "Copy or republish vehicle descriptions, photos, or text without written permission",
+      "Use our logo or branding in any way that could imply endorsement or affiliation"
+    ],
+    "thirdPartyTitle": "3. Third-Party Content",
+    "thirdPartyBody": "Some content (e.g., stock images, third-party map services) may be subject to different licenses. We do our best to credit or use them under proper rights. If you believe any content on our site infringes your copyright, please contact us.",
+    "reportingTitle": "4. Reporting Copyright Concerns",
+    "reportingBody": "If you are a copyright owner or authorized agent and believe your content has been used on our site without proper permission, please contact us with the following details:",
+    "reportingPoints": [
+      "Your name and contact information",
+      "A description of the copyrighted material",
+      "A link to where it appears on our website",
+      "Proof of ownership or authorization"
+    ],
+    "contactInfo": "📧 Email: contact@carvoom.com<br />📞 Phone: (123) 456-7890",
+    "updatesTitle": "5. Updates to This Policy",
+    "updatesBody": "We may update this Copyright Policy as needed. Any changes will be posted here with the revised date."
+  },
+  "Merchandise": {
+    "title": "Gear Up with Car Voom Merch",
+    "subtitle": "Show your love for cars with our exclusive gear and custom accessories.",
+    "apparel": {
+      "title": "Custom Apparel",
+      "description": "From classic tees to comfy hoodies, wear your passion. High-quality materials and cool designs."
+    },
+    "wraps": {
+      "title": "Vehicle Wraps & Decals",
+      "description": "Transform your ride with our professional vehicle wraps and custom decals. Stand out from the crowd."
+    }
+  }
+}

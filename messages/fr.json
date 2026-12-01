@@ -1,0 +1,205 @@
+
+{
+  "RootLayout": {
+    "title": "Car Voom",
+    "description": "Votre partenaire de confiance pour des voitures d'occasion de qualité et des services experts."
+  },
+  "Header": {
+    "home": "Accueil",
+    "inventory": "Inventaire",
+    "about": "À propos",
+    "contact": "Contact",
+    "languages": {
+      "select": "Langue",
+      "en": "English",
+      "fr": "Français",
+      "es": "Español"
+    }
+  },
+  "Footer": {
+    "copyright": "© {year} Car Voom. Tous droits réservés.",
+    "about": "À propos de nous",
+    "contact": "Contactez-nous",
+    "privacy": "Politique de confidentialité",
+    "copyrightPolicy": "Politique de droits d'auteur"
+  },
+  "HomePage": {
+    "title": "Bienvenue chez Car Voom",
+    "subtitle": "Votre partenaire de confiance pour des voitures d'occasion de qualité et des services automobiles experts. Nous nous engageons à vous offrir une expérience exceptionnelle.",
+    "viewCars": "Voir nos voitures"
+  },
+  "Inventory": {
+    "title": "Notre inventaire de voitures",
+    "subtitle": "Parcourez notre sélection de véhicules d'occasion de haute qualité.",
+    "soldCarsTitle": "Voitures Vendues",
+    "viewDetails": "Voir les détails",
+    "year": "Année : {year}",
+    "miles": "{count} KM",
+    "status": {
+      "available": "Disponible",
+      "sold": "Vendu"
+    }
+  },
+  "CarDetailsPage": {
+    "back": "Retour à l'inventaire",
+    "mileage": "Kilométrage",
+    "year": "Année",
+    "miles": "KM",
+    "contact": "Contactez-nous à propos de cette voiture"
+  },
+  "CarDescriptions": {
+    "car_1": "Un VUS fiable et économe en carburant, ce Honda CRV est parfait pour les trajets quotidiens et les voyages en famille. Il a été bien entretenu et est prêt pour sa prochaine aventure.",
+    "car_2": "Ce Dodge Ram robuste et puissant est conçu pour accomplir n'importe quelle tâche. Avec un moteur durable et un intérieur confortable, c'est un excellent choix pour le travail et la conduite quotidienne.",
+    "car_3": "Découvrez le mélange parfait de confort et de fiabilité avec cette Toyota Camry d'occasion certifiée. Faible kilométrage et en parfait état, c'est un excellent choix pour une berline familiale.",
+    "car_4": "Ce hayon sportif et élégant, le Hyundai Veloster, offre une expérience de conduite amusante avec une grande économie de carburant. Il a été bien entretenu et est parfait pour la conduite en ville.",
+    "car_5": "Conduisez avec style avec cette BMW Série 3 d'occasion certifiée. Une combinaison parfaite de luxe et de performance, ce véhicule a un faible kilométrage et a été méticuleusement entretenu.",
+    "car_6": "Une berline classique et économique, cette Alero est un choix pratique pour se déplacer en ville. C'est un modèle plus ancien mais il a été entretenu de manière fiable.",
+    "car_7": "Ce Jeep Compass compact est un excellent VUS polyvalent, offrant une conduite douce et une maniabilité compétente pour les rues de la ville et les escapades de fin de semaine."
+  },
+  "ContactComponent": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous sommes là pour répondre à tous vos besoins automobiles. Contactez-nous dès aujourd'hui !",
+    "phone": "Téléphone",
+    "email": "Courriel",
+    "address": "Adresse"
+  },
+  "ContactForm": {
+    "title": "Envoyez-nous un message",
+    "fullName": "Nom complet",
+    "email": "Adresse courriel",
+    "inquiry": "Votre demande",
+    "submit": "Envoyer le message",
+    "successTitle": "Message envoyé !",
+    "successDescription": "Merci de nous avoir contactés. Nous vous répondrons sous peu.",
+    "errorTitle": "Échec de l'envoi !",
+    "errorDescription": "Une erreur s'est produite lors de l'envoi de votre message. Veuillez réessayer plus tard.",
+    "placeholders": {
+      "fullName": "Jean Dupont",
+      "email": "jean.dupont@example.com",
+      "inquiry": "Je suis intéressé par la Toyota Camry..."
+    },
+    "validation": {
+      "fullNameTooShort": "Le nom complet doit comporter au moins 2 caractères.",
+      "invalidEmail": "Adresse courriel invalide.",
+      "inquiryTooShort": "La demande doit comporter au moins 10 caractères.",
+      "inquiryTooLong": "La demande ne doit pas dépasser 500 caractères."
+    }
+  },
+  "AboutPage": {
+    "title": "À propos de nous",
+    "intro": "Bienvenue chez Car Voom, votre source de confiance pour des voitures d'occasion de qualité à Montréal, Québec.",
+    "whoTitle": "Qui sommes-nous",
+    "whoBody": "Car Voom est un concessionnaire fier d'être local, axé sur l'aide aux gens pour trouver des véhicules fiables et abordables sans tracas. Nous croyons que l'achat d'une voiture doit être une expérience simple, honnête et satisfaisante — et nous sommes là pour que cela se produise.",
+    "offerTitle": "Ce que nous offrons",
+    "offerSubTitle": "Ventes de voitures d'occasion",
+    "offerBody": "Notre inventaire comprend une gamme de véhicules d'occasion bien entretenus, chacun soigneusement inspecté avant la vente. Que vous ayez besoin d'une voiture économique pour vos trajets quotidiens ou d'un véhicule familial spacieux, nous avons des options qui correspondent à vos besoins et à votre budget.",
+    "whyTitle": "Pourquoi choisir Car Voom",
+    "whyPoints": [
+      "Propriété et exploitation locales à Montréal",
+      "Expérience d'achat conviviale et sans pression",
+      "Tarification juste avec une transparence totale",
+      "Une réputation bâtie sur la confiance et le service"
+    ],
+    "missionTitle": "Notre mission",
+    "missionBody": "Rendre l'achat de voiture facile, abordable et sans souci — en mettant l'accent sur des véhicules de qualité et un excellent service client.",
+    "contactTitle": "Contactez-nous",
+    "contactBody": "Intéressé par une voiture ou vous avez des questions? Nous serions ravis de vous entendre.",
+    "phone": "Téléphone:",
+    "email": "Courriel:",
+    "location": "Emplacement:"
+  },
+  "PrivacyPage": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour :",
+    "intro": "Car Voom (« nous », « notre » ou « nos ») s'engage à proteger vos informations personnelles. Cette politique de confidentialité explique comment nous collectons, utilisons et protégeons les informations que vous nous fournissons, conformément à la Loi 25 du Québec et à la LPRPDE.",
+    "infoTitle": "1. Informations que nous collectons",
+    "infoBody": "Lorsque vous utilisez le formulaire de contact sur notre site Web, nous pouvez collecter les informations personnelles suivantes :",
+    "infoPoints": [
+      "Votre nom",
+      "Adresse courriel",
+      "Numéro de téléphone",
+      "Contenu du message ou détails de la demande"
+    ],
+    "purposeTitle": "2. But de la collecte",
+    "purposeBody": "Nous collectons vos informations personnelles uniquement pour :",
+    "purposePoints": [
+      "Répondre à vos demandes",
+      "Fournir des informations sur nos véhicules ou services",
+      "Communiquer avec vous concernant votre demande"
+    ],
+    "consentTitle": "3. Consentement",
+    "consentBody": "En soumettant le formulaire de contact, vous consentez à ce que nous collections et utilisions vos informations aux fins énumérées ci-dessus. Vous pouvez retirer votre consentement à tout moment en nous contactant directement.",
+    "storageTitle": "4. Stockage et sécurité",
+    "storageBody": "Vos informations sont stockées en toute sécurité et ne sont accessibles qu'au personnel autorisé. Nous utilisons des mesures de protection appropriées pour empêcher tout accès ou divulgation non autorisé.",
+    "sharingTitle": "5. Partage d'informations",
+    "sharingBody": "Nous ne vendons, ne louons ni ne partageons vos informations personnelles avec des tiers, sauf :",
+    "sharingPoints": [
+      "Lorsque la loi l'exige",
+      "Avec votre consentement explicite"
+    ],
+    "rightsTitle": "6. Vos droits",
+    "rightsBody": "En vertu de la Loi 25 et de la LPRPDE, vous avez le droit de :",
+    "rightsPoints": [
+      "Accéder à vos informations personnelles",
+      "Demander des corrections",
+      "Retirer votre consentement",
+      "Demander la suppression (si légalement applicable)"
+    ],
+    "rightsContact": "Pour exercer l'un de ces droits, contactez-nous à :",
+    "contactInfo": "📧 <br />📞 +1 (514) 820-6787",
+    "cookiesTitle": "7. Témoins",
+    "cookiesBody": "Notre site Web n'utilise pas de témoins (cookies) ou de technologies de suivi. Aucune donnée personnelle ou non personnelle n'est collectée automatiquement lors de votre visite.",
+    "updatesTitle": "8. Mises à jour de cette politique",
+    "updatesBody": "Cette politique de confidentialité peut être mise à jour pour réfléchir les changements dans nos pratiques ou nos obligations légales. La dernière version sera toujours disponible sur notre site Web."
+  },
+  "CopyrightPage": {
+    "title": "Politique de droits d'auteur",
+    "lastUpdated": "Dernière mise à jour :",
+    "intro": "Tout le contenu de ce site Web est la propriété de Car Voom, sauf indication contraire. Cela inclut, sans s'y limiter :",
+    "introPoints": [
+      "Texte",
+      "Images",
+      "Annonces de véhicules",
+      "Logos et image de marque",
+      "Mises en page et éléments de conception"
+    ],
+    "ownershipTitle": "1. Propriété des droits d'auteur",
+    "ownershipBody": "Tout le matériel original est protégé par la Loi sur le droit d'auteur du Canada et les lois internationales sur le droit d'auteur. Toute utilisation, reproduction ou distribution non autorisée de tout contenu de ce site Web est strictly interdite.",
+    "permittedUseTitle": "2. Utilisation autorisée",
+    "permittedUseYouMay": "Vous pouvez :",
+    "permittedUseYouMayPoints": [
+      "Voir et partager des liens vers nos pages publiques pour un usage personnel et non commercial",
+      "Nous contacter si vous souhaitez référencer ou utiliser notre matériel à quelque fin que ce soit"
+    ],
+    "permittedUseYouMayNot": "Vous ne pouvez pas :",
+    "permittedUseYouMayNotPoints": [
+      "Copier ou republier des descriptions de véhicules, des photos ou du texte sans autorisation écrite",
+      "Utiliser notre logo ou notre image de marque d'une manière qui pourrait impliquer une approbation ou une affiliation"
+    ],
+    "thirdPartyTitle": "3. Contenu de tiers",
+    "thirdPartyBody": "Certains contenus (par exemple, des images de stock, des services de cartographie tiers) peuvent être soumis à des licences différentes. Nous faisons de notre mieux pour les créditer ou les utiliser sous les droits appropriés. Si vous pensez qu'un contenu de notre site enfreint vos droits d'auteur, veuillez nous contacter.",
+    "reportingTitle": "4. Signaler des problèmes de droits d'auteur",
+    "reportingBody": "Si vous êtes titulaire de droits d'auteur ou un agent autorisé et que vous pensez que votre contenu a été utilisé sur notre site sans autorisation appropriée, veuillez nous contacter avec les détails suivants :",
+    "reportingPoints": [
+      "Votre nom et vos coordonnées",
+      "Une description du matériel protégé par le droit d'auteur",
+      "Un lien vers l'endroit où il apparaît sur notre site Web",
+      "Une preuve de propriété ou d'autorisation"
+    ],
+    "contactInfo": "📧 Courriel : contact@carvoom.com<br />📞 Téléphone : (123) 456-7890",
+    "updatesTitle": "5. Mises à jour de cette politique",
+    "updatesBody": "Nous pouvons mettre à jour cette politique de droits d'auteur si nécessaire. Toutes les modifications seront publiées ici avec la date de révision."
+  },
+  "Merchandise": {
+    "title": "Équipez-vous avec les produits Car Voom",
+    "subtitle": "Montrez votre amour pour les voitures avec nos articles exclusifs et nos accessoires personnalisés.",
+    "apparel": {
+      "title": "Vêtements Personnalisés",
+      "description": "Des t-shirts classiques aux sweats à capuche confortables, portez votre passion. Matériaux de haute qualité et designs sympas."
+    },
+    "wraps": {
+      "title": "Wraps et décalcomanies pour véhicules",
+      "description": "Transformez votre voiture avec nos wraps professionnels et nos décalcomanies personnalisées. Démarquez-vous."
+    }
+  }
+}
