@@ -8,13 +8,13 @@ export async function Merchandise() {
 
   const merchandiseItems = [
     {
-      image: "/Car images/Merchandise/T-shirt.jpg",
+      image: "/Car images/Merchandise/T-shirt.webp",
       title: t('apparel.title'),
       description: t('apparel.description'),
       hint: "t-shirt apparel"
     },
     {
-      image: "/Car images/Merchandise/Car Wrap.jpg",
+      image: "/Car images/Merchandise/Car Wrap.webp",
       title: t('wraps.title'),
       description: t('wraps.description'),
       hint: "car wrap"

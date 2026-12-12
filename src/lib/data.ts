@@ -15,8 +15,8 @@ export const cars: Car[] = [
   {
     id: 1,
     name: "Honda CRV",
-    images: ["/Car images/Honda CRV 2010/photo_2.jpg", "/Car images/Honda CRV 2010/photo_1.jpg", "/Car images/Honda CRV 2010/photo_3.jpg", "/Car images/Honda CRV 2010/photo_4.jpg",
-      "/Car images/Honda CRV 2010/photo_5.jpg"],
+    images: ["/Car images/Honda CRV 2010/photo_2.webp", "/Car images/Honda CRV 2010/photo_1.webp", "/Car images/Honda CRV 2010/photo_3.webp", "/Car images/Honda CRV 2010/photo_4.webp",
+      "/Car images/Honda CRV 2010/photo_5.webp"],
     price: 6500,
     mileage: 264000,
     year: 2010,
@@ -26,8 +26,8 @@ export const cars: Car[] = [
   {
     id: 2,
     name: "Dodge Ram",
-    images: ["/Car images/Dodge Ram 2015/photo_1.jpg", "/Car images/Dodge Ram 2015/photo_2.jpg", "/Car images/Dodge Ram 2015/photo_3.jpg", "/Car images/Dodge Ram 2015/photo_4.jpg",
-      "/Car images/Dodge Ram 2015/photo_5.jpg"],
+    images: ["/Car images/Dodge Ram 2015/photo_1.webp", "/Car images/Dodge Ram 2015/photo_2.webp", "/Car images/Dodge Ram 2015/photo_3.webp", "/Car images/Dodge Ram 2015/photo_4.webp",
+      "/Car images/Dodge Ram 2015/photo_5.webp"],
     price: 16500,
     mileage: 221000,
     year: 2015,
@@ -47,8 +47,8 @@ export const cars: Car[] = [
     {
     id: 4,
     name: "Hyundai Veloster",
-    images: ["/Car images/Hyundai Veloster 2013/photo_2.jpg", "/Car images/Hyundai Veloster 2013/photo_3.jpg", "/Car images/Hyundai Veloster 2013/photo_4.jpg",
-       "/Car images/Hyundai Veloster 2013/photo_7.jpg"],
+    images: ["/Car images/Hyundai Veloster 2013/photo_2.webp", "/Car images/Hyundai Veloster 2013/photo_3.webp", "/Car images/Hyundai Veloster 2013/photo_4.webp",
+       "/Car images/Hyundai Veloster 2013/photo_7.webp"],
     price: 4500,
     mileage: 178000,
     year: 2013,
@@ -68,7 +68,7 @@ export const cars: Car[] = [
   {
     id: 6,
     name: "Alero",
-    images: ["/Car images/Alero 2000/photo_1.jpg", "/Car images/Alero 2000/photo_2.jpg", "/Car images/Alero 2000/photo_4.jpg"],
+    images: ["/Car images/Alero 2000/photo_1.webp", "/Car images/Alero 2000/photo_2.webp", "/Car images/Alero 2000/photo_4.webp"],
     price: 2000,
     mileage: 106000,
     year: 2000,
@@ -78,7 +78,7 @@ export const cars: Car[] = [
   {
     id: 7,
     name: "Jeep Compass",
-    images: ["/Car images/Jeep Compass 2011/photo_1.jpg", "/Car images/Jeep Compass 2011/photo_2.jpg", "/Car images/Jeep Compass 2011/photo_3.jpg"],
+    images: ["/Car images/Jeep Compass 2011/photo_1.webp", "/Car images/Jeep Compass 2011/photo_2.webp", "/Car images/Jeep Compass 2011/photo_3.webp"],
     price: 4000,
     mileage: 180000,
     year: 2011,

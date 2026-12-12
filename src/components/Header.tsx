@@ -59,7 +59,7 @@ export function Header() {
             onClick={handleLogoClick}
           >
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt="Car Voom Logo"
               width={80}
               height={80}
@@ -95,7 +95,7 @@ export function Header() {
                     onClick={handleLogoClick}
                 >
                     <Image
-                      src="/logo.png"
+                      src="/logo.webp"
                       alt="Car Voom Logo"
                       width={80}
                       height={80}
